@@ -51,8 +51,8 @@ Spatial configuration before, during, and after the percolation transition:
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/kinetic-percolation.git
-cd kinetic-percolation
+git clone https://github.com/eitanas/RW_PT.git
+cd RW_PT
 pip install -r requirements.txt
 ```
 
@@ -118,7 +118,7 @@ If you use this code in your research, please cite:
 @software{kinetic_percolation,
   title = {Percolation in a Kinetic Random Geometric Graph},
   year = {2025},
-  url = {https://github.com/YOUR_USERNAME/kinetic-percolation}
+  url = {https://github.com/eitanas/RW_PT}
 }
 ```
 
