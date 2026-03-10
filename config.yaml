@@ -1,0 +1,52 @@
+simulation:
+  N: 10000
+  D: 2
+  L: 500
+  num_steps: 200
+  beta: 1.0
+  num_realizations: 4
+  periodic: true
+
+autocorrelation:
+  equilibration_discard: 10
+  thin_by: 1
+
+verification:
+  system_sizes: [1000, 2000, 4000, 8000, 10000]
+  lambda1_vals: [0.2, 0.25, 0.3, 0.35, 0.4]
+  lambda2_min: 1.5
+  lambda2_max: 3.5
+  lambda2_count: 21
+  beta_vals: [0.1, 1.0, 10.0]
+  lambda2_c_estimate: 2.4
+  output_subdir: null
+  theory:
+    nu: 1.333333
+    beta: 0.138889
+
+quick:
+  system_sizes: [1000, 2000]
+  num_steps: 100
+  num_realizations: 3
+  lambda1_vals: [0.2, 0.3]
+  lambda2_min: 1.5
+  lambda2_max: 3.2
+  lambda2_count: 12
+  beta_vals: [1.0]
+
+fast:
+  system_sizes: [2000, 4000, 10000]
+  num_steps: 80
+  num_realizations: 2
+  lambda1_vals: [0.2, 0.3]
+  lambda2_min: 1.5
+  lambda2_max: 3.5
+  lambda2_count: 21
+  beta_vals: [1.0]
+
+clusters:
+  l1: 0.3
+  l2_before: 2.0
+  l2_after: 2.8
+  N: 2000
+  steps: 80

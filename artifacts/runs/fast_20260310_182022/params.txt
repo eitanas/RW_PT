@@ -1,0 +1,7 @@
+N = [2000, 4000, 10000]
+steps = 80
+realizations = 2
+lambda1 = [0.2, 0.3]
+lambda2 = [1.50..3.50] (21 pts)
+beta = [1.0]
+L = 500.0

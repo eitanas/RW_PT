@@ -1,0 +1,18 @@
+======================================================================
+CRITICAL EXPONENT ANALYSIS REPORT
+======================================================================
+Data: N = [1000, 2000]
+lambda2 range: [1.500, 3.200], 12 points
+
+Exponent             Exact 2D     l1=0.2               l1=0.3              
+----------------------------------------------------------------------
+lambda2_c            --           2.3656               1.7911              
+gamma/nu             1.7917       0.7136               0.0890              
+beta/nu              0.1042       -0.1080              0.1762              
+1/nu                 0.7500       -0.1104              0.0181              
+nu                   1.3333       nan                  55.1045             
+beta (direct)        0.1389       0.1624               0.3006              
+
+NOTE: With only 2 system sizes (N=1000, 2000), power-law fits have
+no error bars from regression. Results are indicative, not definitive.
+For publication-quality exponents, use N >= {1000, 2000, 4000, 8000}.
